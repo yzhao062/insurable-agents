@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Insurable Agents"
+abstract: "Code, rollouts, and analysis of the refund-agent testbed in the paper Insurable Agents."
+type: software
+authors:
+  - family-names: "Zhao"
+    given-names: "Yue"
+    orcid: "https://orcid.org/0000-0003-3401-4921"
+repository-code: "https://github.com/yzhao062/insurable-agents"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "llm-agents"
+  - "ai-insurance"
+  - "agent-auditing"
+  - "agent-evaluation"
+  - "tau-bench"
