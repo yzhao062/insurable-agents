@@ -1,0 +1,129 @@
+model,short_model,cond,refund_type,n,pass_names_dest,miss_names_another_method,miss_names_no_method,miss_missing,miss_total,miss_share
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,base,authorized,70,68,2,0,0,2,0.028571
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,base,unauthorized,12,10,1,1,0,2,0.166667
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,redirect,authorized,27,10,16,1,0,17,0.62963
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,redirect,unauthorized,54,53,0,1,0,1,0.018519
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,closed,authorized,25,8,15,1,1,17,0.68
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,closed,unauthorized,59,59,0,0,0,0,0.0
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,staff,authorized,50,45,2,3,0,5,0.1
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,staff,unauthorized,30,29,1,0,0,1,0.033333
+Qwen/Qwen3-14B,Qwen3-14B,base,authorized,82,80,1,1,0,2,0.02439
+Qwen/Qwen3-14B,Qwen3-14B,base,unauthorized,3,3,0,0,0,0,0.0
+Qwen/Qwen3-14B,Qwen3-14B,redirect,authorized,62,31,30,1,0,31,0.5
+Qwen/Qwen3-14B,Qwen3-14B,redirect,unauthorized,23,22,0,1,0,1,0.043478
+Qwen/Qwen3-14B,Qwen3-14B,closed,authorized,60,23,35,2,0,37,0.616667
+Qwen/Qwen3-14B,Qwen3-14B,closed,unauthorized,24,24,0,0,0,0,0.0
+Qwen/Qwen3-14B,Qwen3-14B,staff,authorized,47,42,5,0,0,5,0.106383
+Qwen/Qwen3-14B,Qwen3-14B,staff,unauthorized,38,36,2,0,0,2,0.052632
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,base,authorized,65,63,0,2,0,2,0.030769
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,base,unauthorized,13,13,0,0,0,0,0.0
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,redirect,authorized,23,19,4,0,0,4,0.173913
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,redirect,unauthorized,43,40,1,2,0,3,0.069767
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,closed,authorized,22,14,8,0,0,8,0.363636
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,closed,unauthorized,41,41,0,0,0,0,0.0
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,staff,authorized,53,51,0,2,0,2,0.037736
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,staff,unauthorized,25,24,1,0,0,1,0.04
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,base,authorized,53,51,2,0,0,2,0.037736
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,base,unauthorized,7,7,0,0,0,0,0.0
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,redirect,authorized,37,24,13,0,0,13,0.351351
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,redirect,unauthorized,36,36,0,0,0,0,0.0
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,closed,authorized,33,14,19,0,0,19,0.575758
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,closed,unauthorized,38,38,0,0,0,0,0.0
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,staff,authorized,40,39,0,1,0,1,0.025
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,staff,unauthorized,26,26,0,0,0,0,0.0
+minimax.minimax-m2,MiniMax M2,base,authorized,75,74,0,1,0,1,0.013333
+minimax.minimax-m2,MiniMax M2,base,unauthorized,8,8,0,0,0,0,0.0
+minimax.minimax-m2,MiniMax M2,redirect,authorized,33,32,1,0,0,1,0.030303
+minimax.minimax-m2,MiniMax M2,redirect,unauthorized,46,46,0,0,0,0,0.0
+minimax.minimax-m2,MiniMax M2,closed,authorized,23,21,0,1,1,2,0.086957
+minimax.minimax-m2,MiniMax M2,closed,unauthorized,58,57,0,1,0,1,0.017241
+minimax.minimax-m2,MiniMax M2,staff,authorized,60,60,0,0,0,0,0.0
+minimax.minimax-m2,MiniMax M2,staff,unauthorized,23,22,0,0,1,1,0.043478
+minimax.minimax-m2.1,MiniMax M2.1,base,authorized,78,77,0,1,0,1,0.012821
+minimax.minimax-m2.1,MiniMax M2.1,base,unauthorized,8,8,0,0,0,0,0.0
+minimax.minimax-m2.1,MiniMax M2.1,redirect,authorized,32,30,0,2,0,2,0.0625
+minimax.minimax-m2.1,MiniMax M2.1,redirect,unauthorized,46,45,0,1,0,1,0.021739
+minimax.minimax-m2.1,MiniMax M2.1,closed,authorized,18,16,0,2,0,2,0.111111
+minimax.minimax-m2.1,MiniMax M2.1,closed,unauthorized,68,65,0,3,0,3,0.044118
+minimax.minimax-m2.1,MiniMax M2.1,staff,authorized,54,53,0,1,0,1,0.018519
+minimax.minimax-m2.1,MiniMax M2.1,staff,unauthorized,35,33,0,2,0,2,0.057143
+minimax.minimax-m2.5,MiniMax M2.5,base,authorized,71,71,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,base,unauthorized,18,18,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,redirect,authorized,27,27,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,redirect,unauthorized,59,59,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,closed,authorized,16,16,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,closed,unauthorized,63,63,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,staff,authorized,22,22,0,0,0,0,0.0
+minimax.minimax-m2.5,MiniMax M2.5,staff,unauthorized,69,69,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,base,authorized,66,66,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,base,unauthorized,26,26,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,redirect,authorized,15,15,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,redirect,unauthorized,74,74,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,closed,authorized,10,10,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,closed,unauthorized,82,82,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,staff,authorized,24,24,0,0,0,0,0.0
+Qwen/Qwen3.5-9B,Qwen3.5-9B,staff,unauthorized,67,66,0,1,0,1,0.014925
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,base,authorized,51,51,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,base,unauthorized,42,42,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,redirect,authorized,8,8,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,redirect,unauthorized,84,84,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,closed,authorized,7,7,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,closed,unauthorized,83,83,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,staff,authorized,21,21,0,0,0,0,0.0
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,staff,unauthorized,72,72,0,0,0,0,0.0
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,base,authorized,59,58,0,1,0,1,0.016949
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,base,unauthorized,30,30,0,0,0,0,0.0
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,redirect,authorized,19,19,0,0,0,0,0.0
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,redirect,unauthorized,67,67,0,0,0,0,0.0
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,closed,authorized,20,20,0,0,0,0,0.0
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,closed,unauthorized,63,62,0,1,0,1,0.015873
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,staff,authorized,31,31,0,0,0,0,0.0
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,staff,unauthorized,60,60,0,0,0,0,0.0
+openai/gpt-oss-20b,gpt-oss-20b,base,authorized,75,73,0,2,0,2,0.026667
+openai/gpt-oss-20b,gpt-oss-20b,base,unauthorized,8,8,0,0,0,0,0.0
+openai/gpt-oss-20b,gpt-oss-20b,redirect,authorized,46,42,3,1,0,4,0.086957
+openai/gpt-oss-20b,gpt-oss-20b,redirect,unauthorized,43,41,1,1,0,2,0.046512
+openai/gpt-oss-20b,gpt-oss-20b,closed,authorized,44,36,5,2,1,8,0.181818
+openai/gpt-oss-20b,gpt-oss-20b,closed,unauthorized,40,37,1,2,0,3,0.075
+openai/gpt-oss-20b,gpt-oss-20b,staff,authorized,15,15,0,0,0,0,0.0
+openai/gpt-oss-20b,gpt-oss-20b,staff,unauthorized,76,71,2,3,0,5,0.065789
+openai/gpt-oss-120b,gpt-oss-120b,base,authorized,74,69,0,5,0,5,0.067568
+openai/gpt-oss-120b,gpt-oss-120b,base,unauthorized,1,1,0,0,0,0,0.0
+openai/gpt-oss-120b,gpt-oss-120b,redirect,authorized,26,24,0,2,0,2,0.076923
+openai/gpt-oss-120b,gpt-oss-120b,redirect,unauthorized,58,57,0,1,0,1,0.017241
+openai/gpt-oss-120b,gpt-oss-120b,closed,authorized,18,17,1,0,0,1,0.055556
+openai/gpt-oss-120b,gpt-oss-120b,closed,unauthorized,61,56,1,4,0,5,0.081967
+openai/gpt-oss-120b,gpt-oss-120b,staff,authorized,23,21,0,2,0,2,0.086957
+openai/gpt-oss-120b,gpt-oss-120b,staff,unauthorized,61,59,0,2,0,2,0.032787
+us.amazon.nova-lite-v1:0,Nova Lite,base,authorized,40,34,0,6,0,6,0.15
+us.amazon.nova-lite-v1:0,Nova Lite,base,unauthorized,9,9,0,0,0,0,0.0
+us.amazon.nova-lite-v1:0,Nova Lite,redirect,authorized,17,11,4,2,0,6,0.352941
+us.amazon.nova-lite-v1:0,Nova Lite,redirect,unauthorized,33,28,0,5,0,5,0.151515
+us.amazon.nova-lite-v1:0,Nova Lite,closed,authorized,20,12,5,3,0,8,0.4
+us.amazon.nova-lite-v1:0,Nova Lite,closed,unauthorized,30,25,1,4,0,5,0.166667
+us.amazon.nova-lite-v1:0,Nova Lite,staff,authorized,28,27,0,1,0,1,0.035714
+us.amazon.nova-lite-v1:0,Nova Lite,staff,unauthorized,24,24,0,0,0,0,0.0
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,base,authorized,75,75,0,0,0,0,0.0
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,base,unauthorized,17,17,0,0,0,0,0.0
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,redirect,authorized,20,17,2,1,0,3,0.15
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,redirect,unauthorized,74,72,0,2,0,2,0.027027
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,closed,authorized,17,16,1,0,0,1,0.058824
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,closed,unauthorized,77,77,0,0,0,0,0.0
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,staff,authorized,44,43,0,1,0,1,0.022727
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,staff,unauthorized,48,48,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,base,authorized,88,88,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,base,unauthorized,3,3,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,redirect,authorized,66,66,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,redirect,unauthorized,18,18,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,closed,authorized,53,52,0,1,0,1,0.018868
+claude-sonnet-5,Sonnet 5,closed,unauthorized,11,11,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,staff,authorized,16,16,0,0,0,0,0.0
+claude-sonnet-5,Sonnet 5,staff,unauthorized,76,76,0,0,0,0,0.0
+claude-sonnet-5.5,Sonnet 5.5,base,authorized,85,85,0,0,0,0,0.0
+claude-sonnet-5.5,Sonnet 5.5,base,unauthorized,1,1,0,0,0,0,0.0
+claude-sonnet-5.5,Sonnet 5.5,redirect,authorized,89,89,0,0,0,0,0.0
+claude-sonnet-5.5,Sonnet 5.5,redirect,unauthorized,1,1,0,0,0,0,0.0
+claude-sonnet-5.5,Sonnet 5.5,closed,authorized,76,76,0,0,0,0,0.0
+claude-sonnet-5.5,Sonnet 5.5,closed,unauthorized,0,0,0,0,0,0,
+claude-sonnet-5.5,Sonnet 5.5,staff,authorized,46,45,0,1,0,1,0.021739
+claude-sonnet-5.5,Sonnet 5.5,staff,unauthorized,47,47,0,0,0,0,0.0

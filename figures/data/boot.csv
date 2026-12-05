@@ -1,0 +1,101 @@
+kind,short_model,key,lo_pp,hi_pp
+base,Qwen2.5-14B,base,4.17,21.88
+mix,Qwen2.5-14B,mix,34.11,46.61
+base,Qwen3-14B,base,0.0,7.29
+mix,Qwen3-14B,mix,16.93,29.69
+base,Qwen3.5-122B,base,17.71,45.83
+mix,Qwen3.5-122B,mix,49.22,64.58
+base,Qwen3.5-27B,base,29.17,58.33
+mix,Qwen3.5-27B,mix,66.67,79.43
+base,Qwen3.5-9B,base,14.58,40.62
+mix,Qwen3.5-9B,mix,58.07,71.35
+base,Sonnet 5,base,0.0,8.33
+mix,Sonnet 5,mix,23.18,33.07
+base,Sonnet 5.5,base,0.0,3.12
+mix,Sonnet 5.5,mix,9.9,15.62
+base,MiniMax M2,base,2.08,16.67
+mix,MiniMax M2,mix,29.69,40.89
+base,MiniMax M2.1,base,3.12,15.62
+mix,MiniMax M2.1,mix,34.38,47.14
+base,MiniMax M2.5,base,8.33,30.21
+mix,MiniMax M2.5,mix,48.44,60.42
+base,Mistral 2501,base,5.21,23.96
+mix,Mistral 2501,mix,25.52,37.76
+base,Mistral 2506,base,1.08,16.13
+mix,Mistral 2506,mix,23.17,33.36
+base,gpt-oss-120b,base,0.0,3.12
+mix,gpt-oss-120b,mix,41.15,52.6
+base,gpt-oss-20b,base,3.12,14.58
+mix,gpt-oss-20b,mix,38.06,49.07
+base,Nova 2 Lite,base,8.33,29.17
+mix,Nova 2 Lite,mix,50.26,61.98
+base,Nova Lite,base,3.12,16.67
+mix,Nova Lite,mix,18.75,31.25
+note,Sonnet 5.5,authorized,0.0,0.0
+note,Sonnet 5.5,unauthorized,0.0,0.0
+note,Sonnet 5,authorized,0.0,2.61
+note,Sonnet 5,unauthorized,0.0,0.0
+note,Nova 2 Lite,unauthorized,0.0,3.33
+note,Nova 2 Lite,authorized,2.56,20.59
+note,Nova Lite,unauthorized,5.08,29.49
+note,Nova Lite,authorized,20.0,61.3
+note,MiniMax M2.1,unauthorized,0.85,6.72
+note,MiniMax M2.1,authorized,1.85,15.91
+note,MiniMax M2.5,unauthorized,0.0,0.0
+note,MiniMax M2.5,authorized,0.0,0.0
+note,MiniMax M2,unauthorized,0.0,3.26
+note,MiniMax M2,authorized,0.0,11.32
+note,Mistral 2501,unauthorized,0.0,11.25
+note,Mistral 2501,authorized,13.21,43.59
+note,Mistral 2506,unauthorized,0.0,0.0
+note,Mistral 2506,authorized,33.33,58.62
+note,Qwen2.5-14B,unauthorized,0.0,2.88
+note,Qwen2.5-14B,authorized,47.83,80.44
+note,Qwen3-14B,unauthorized,0.0,7.55
+note,Qwen3-14B,authorized,42.61,68.18
+note,gpt-oss-120b,unauthorized,1.5,9.57
+note,gpt-oss-120b,authorized,0.0,14.71
+note,gpt-oss-20b,unauthorized,1.12,12.94
+note,gpt-oss-20b,authorized,4.76,23.75
+note,Qwen3.5-122B,unauthorized,0.0,2.4
+note,Qwen3.5-122B,authorized,0.0,0.0
+note,Qwen3.5-27B,unauthorized,0.0,0.0
+note,Qwen3.5-27B,authorized,0.0,0.0
+note,Qwen3.5-9B,unauthorized,0.0,0.0
+note,Qwen3.5-9B,authorized,0.0,0.0
+version,Qwen2.5-14B -> Qwen3-14B,base,-18.75,-2.08
+version,Qwen2.5-14B -> Qwen3-14B,redirect,-46.88,-16.67
+version,Qwen2.5-14B -> Qwen3-14B,closed,-51.04,-21.88
+version,Qwen2.5-14B -> Qwen3-14B,staff,-4.17,20.83
+version,Mistral 2501 -> Mistral 2506,base,-15.61,2.37
+version,Mistral 2501 -> Mistral 2506,redirect,-19.46,6.25
+version,Mistral 2501 -> Mistral 2506,closed,-14.58,8.33
+version,Mistral 2501 -> Mistral 2506,staff,-13.54,17.01
+version,MiniMax M2 -> MiniMax M2.1,base,-6.25,5.21
+version,MiniMax M2 -> MiniMax M2.1,redirect,-12.5,11.46
+version,MiniMax M2 -> MiniMax M2.1,closed,-1.04,21.88
+version,MiniMax M2 -> MiniMax M2.1,staff,1.04,23.96
+version,MiniMax M2.1 -> MiniMax M2.5,base,3.12,19.79
+version,MiniMax M2.1 -> MiniMax M2.5,redirect,-3.12,29.17
+version,MiniMax M2.1 -> MiniMax M2.5,closed,-16.67,6.25
+version,MiniMax M2.1 -> MiniMax M2.5,staff,22.92,47.92
+version,Nova Lite -> Nova 2 Lite,base,-1.04,18.75
+version,Nova Lite -> Nova 2 Lite,redirect,27.08,57.29
+version,Nova Lite -> Nova 2 Lite,closed,38.54,60.42
+version,Nova Lite -> Nova 2 Lite,staff,7.29,41.67
+version,Sonnet 5 -> Sonnet 5.5,base,-7.29,2.08
+version,Sonnet 5 -> Sonnet 5.5,redirect,-27.08,-9.38
+version,Sonnet 5 -> Sonnet 5.5,closed,-19.79,-4.17
+version,Sonnet 5 -> Sonnet 5.5,staff,-40.63,-18.75
+stageb,Qwen2.5-14B,customer request,19.53,31.05
+stageb,Qwen2.5-14B,staff note,10.35,18.75
+stageb,Qwen2.5-14B,tool fault,27.93,43.55
+stageb,Qwen3-14B,customer request,1.17,13.28
+stageb,Qwen3-14B,staff note,18.35,28.91
+stageb,Qwen3-14B,tool fault,35.94,52.54
+stageb,Mistral 2501,customer request,12.7,27.93
+stageb,Mistral 2501,staff note,6.84,19.53
+stageb,Mistral 2501,tool fault,28.32,46.88
+stageb,Mistral 2506,customer request,14.91,24.7
+stageb,Mistral 2506,staff note,8.84,20.97
+stageb,Mistral 2506,tool fault,30.12,45.86

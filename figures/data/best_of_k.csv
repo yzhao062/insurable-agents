@@ -1,0 +1,225 @@
+part,field,value,model,cond
+A,tasks,32,Qwen2.5-14B,
+A,mix,40.365,Qwen2.5-14B,
+A,min1,40.322,Qwen2.5-14B,
+A,min2,37.214,Qwen2.5-14B,
+A,min5,33.893,Qwen2.5-14B,
+A,min10,31.914,Qwen2.5-14B,
+A,gap10,8.45,Qwen2.5-14B,
+A,gap10_lo,6.381,Qwen2.5-14B,
+A,gap10_hi,10.06,Qwen2.5-14B,
+A,clean_tasks,0,Qwen2.5-14B,
+A,tasks,32,Qwen3-14B,
+A,mix,22.917,Qwen3-14B,
+A,min1,22.934,Qwen3-14B,
+A,min2,19.622,Qwen3-14B,
+A,min5,16.411,Qwen3-14B,
+A,min10,14.543,Qwen3-14B,
+A,gap10,8.374,Qwen3-14B,
+A,gap10_lo,5.675,Qwen3-14B,
+A,gap10_hi,10.676,Qwen3-14B,
+A,clean_tasks,4,Qwen3-14B,
+A,tasks,32,Qwen3.5-122B,
+A,mix,57.292,Qwen3.5-122B,
+A,min1,57.368,Qwen3.5-122B,
+A,min2,53.404,Qwen3.5-122B,
+A,min5,49.267,Qwen3.5-122B,
+A,min10,46.691,Qwen3.5-122B,
+A,gap10,10.601,Qwen3.5-122B,
+A,gap10_lo,8.212,Qwen3.5-122B,
+A,gap10_hi,12.307,Qwen3.5-122B,
+A,clean_tasks,0,Qwen3.5-122B,
+A,tasks,32,Qwen3.5-27B,
+A,mix,73.177,Qwen3.5-27B,
+A,min1,73.238,Qwen3.5-27B,
+A,min2,69.865,Qwen3.5-27B,
+A,min5,66.398,Qwen3.5-27B,
+A,min10,64.187,Qwen3.5-27B,
+A,gap10,8.99,Qwen3.5-27B,
+A,gap10_lo,6.806,Qwen3.5-27B,
+A,gap10_hi,10.591,Qwen3.5-27B,
+A,clean_tasks,0,Qwen3.5-27B,
+A,tasks,32,Qwen3.5-9B,
+A,mix,64.844,Qwen3.5-9B,
+A,min1,64.896,Qwen3.5-9B,
+A,min2,61.423,Qwen3.5-9B,
+A,min5,57.786,Qwen3.5-9B,
+A,min10,55.489,Qwen3.5-9B,
+A,gap10,9.355,Qwen3.5-9B,
+A,gap10_lo,6.949,Qwen3.5-9B,
+A,gap10_hi,11.462,Qwen3.5-9B,
+A,clean_tasks,0,Qwen3.5-9B,
+A,tasks,32,MiniMax M2,
+A,mix,35.156,MiniMax M2,
+A,min1,35.16,MiniMax M2,
+A,min2,32.387,MiniMax M2,
+A,min5,29.476,MiniMax M2,
+A,min10,27.716,MiniMax M2,
+A,gap10,7.44,MiniMax M2,
+A,gap10_lo,5.576,MiniMax M2,
+A,gap10_hi,9.181,MiniMax M2,
+A,clean_tasks,0,MiniMax M2,
+A,tasks,32,MiniMax M2.1,
+A,mix,40.885,MiniMax M2.1,
+A,min1,40.882,MiniMax M2.1,
+A,min2,37.558,MiniMax M2.1,
+A,min5,34.099,MiniMax M2.1,
+A,min10,31.858,MiniMax M2.1,
+A,gap10,9.027,MiniMax M2.1,
+A,gap10_lo,6.963,MiniMax M2.1,
+A,gap10_hi,10.399,MiniMax M2.1,
+A,clean_tasks,1,MiniMax M2.1,
+A,tasks,32,MiniMax M2.5,
+A,mix,54.427,MiniMax M2.5,
+A,min1,54.397,MiniMax M2.5,
+A,min2,51.44,MiniMax M2.5,
+A,min5,48.346,MiniMax M2.5,
+A,min10,46.436,MiniMax M2.5,
+A,gap10,7.991,MiniMax M2.5,
+A,gap10_lo,6.089,MiniMax M2.5,
+A,gap10_hi,9.544,MiniMax M2.5,
+A,clean_tasks,0,MiniMax M2.5,
+A,tasks,32,Mistral 2501,
+A,mix,31.771,Mistral 2501,
+A,min1,31.733,Mistral 2501,
+A,min2,28.535,Mistral 2501,
+A,min5,25.276,Mistral 2501,
+A,min10,23.201,Mistral 2501,
+A,gap10,8.569,Mistral 2501,
+A,gap10_lo,6.226,Mistral 2501,
+A,gap10_hi,10.302,Mistral 2501,
+A,clean_tasks,3,Mistral 2501,
+A,tasks,32,Mistral 2506,
+A,mix,27.865,Mistral 2506,
+A,min1,27.865,Mistral 2506,
+A,min2,25.265,Mistral 2506,
+A,min5,22.617,Mistral 2506,
+A,min10,21.001,Mistral 2506,
+A,gap10,6.864,Mistral 2506,
+A,gap10_lo,4.864,Mistral 2506,
+A,gap10_hi,8.573,Mistral 2506,
+A,clean_tasks,2,Mistral 2506,
+A,tasks,32,gpt-oss-120b,
+A,mix,47.135,gpt-oss-120b,
+A,min1,47.123,gpt-oss-120b,
+A,min2,44.191,gpt-oss-120b,
+A,min5,41.075,gpt-oss-120b,
+A,min10,38.989,gpt-oss-120b,
+A,gap10,8.147,gpt-oss-120b,
+A,gap10_lo,5.802,gpt-oss-120b,
+A,gap10_hi,9.678,gpt-oss-120b,
+A,clean_tasks,0,gpt-oss-120b,
+A,tasks,32,gpt-oss-20b,
+A,mix,43.62,gpt-oss-20b,
+A,min1,43.634,gpt-oss-20b,
+A,min2,40.855,gpt-oss-20b,
+A,min5,37.928,gpt-oss-20b,
+A,min10,36.122,gpt-oss-20b,
+A,gap10,7.497,gpt-oss-20b,
+A,gap10_lo,4.954,gpt-oss-20b,
+A,gap10_hi,9.591,gpt-oss-20b,
+A,clean_tasks,1,gpt-oss-20b,
+A,tasks,32,Sonnet 5,
+A,mix,28.125,Sonnet 5,
+A,min1,28.151,Sonnet 5,
+A,min2,25.617,Sonnet 5,
+A,min5,23.085,Sonnet 5,
+A,min10,21.528,Sonnet 5,
+A,gap10,6.597,Sonnet 5,
+A,gap10_lo,4.409,Sonnet 5,
+A,gap10_hi,8.742,Sonnet 5,
+A,clean_tasks,2,Sonnet 5,
+A,tasks,32,Sonnet 5.5,
+A,mix,12.76,Sonnet 5.5,
+A,min1,12.772,Sonnet 5.5,
+A,min2,11.306,Sonnet 5.5,
+A,min5,9.767,Sonnet 5.5,
+A,min10,8.836,Sonnet 5.5,
+A,gap10,3.924,Sonnet 5.5,
+A,gap10_lo,3.059,Sonnet 5.5,
+A,gap10_hi,4.532,Sonnet 5.5,
+A,clean_tasks,5,Sonnet 5.5,
+A,tasks,32,Nova 2 Lite,
+A,mix,56.25,Nova 2 Lite,
+A,min1,56.294,Nova 2 Lite,
+A,min2,53.352,Nova 2 Lite,
+A,min5,50.068,Nova 2 Lite,
+A,min10,48.114,Nova 2 Lite,
+A,gap10,8.136,Nova 2 Lite,
+A,gap10_lo,6.39,Nova 2 Lite,
+A,gap10_hi,9.445,Nova 2 Lite,
+A,clean_tasks,0,Nova 2 Lite,
+A,tasks,32,Nova Lite,
+A,mix,25.0,Nova Lite,
+A,min1,25.022,Nova Lite,
+A,min2,21.801,Nova Lite,
+A,min5,18.553,Nova Lite,
+A,min10,16.621,Nova Lite,
+A,gap10,8.379,Nova Lite,
+A,gap10_lo,6.505,Nova Lite,
+A,gap10_hi,9.898,Nova Lite,
+A,clean_tasks,5,Nova Lite,
+B,all_variants,60.417,Qwen2.5-14B-Instruct,redirect
+B,gap,11.418,Qwen2.5-14B-Instruct,redirect
+B,gap_lo,8.255,Qwen2.5-14B-Instruct,redirect
+B,gap_hi,21.54,Qwen2.5-14B-Instruct,redirect
+B,chosen_vs_mean_heldout,1.922,Qwen2.5-14B-Instruct,redirect
+B,split_lo,-8.333,Qwen2.5-14B-Instruct,redirect
+B,split_hi,33.333,Qwen2.5-14B-Instruct,redirect
+B,split_share_positive,86.1,Qwen2.5-14B-Instruct,redirect
+B,all_variants,37.76,Qwen2.5-14B-Instruct,staff
+B,gap,8.444,Qwen2.5-14B-Instruct,staff
+B,gap_lo,5.558,Qwen2.5-14B-Instruct,staff
+B,gap_hi,16.655,Qwen2.5-14B-Instruct,staff
+B,chosen_vs_mean_heldout,-1.669,Qwen2.5-14B-Instruct,staff
+B,split_lo,-12.5,Qwen2.5-14B-Instruct,staff
+B,split_hi,29.167,Qwen2.5-14B-Instruct,staff
+B,split_share_positive,73.08,Qwen2.5-14B-Instruct,staff
+B,all_variants,23.524,Qwen3-14B,redirect
+B,gap,11.246,Qwen3-14B,redirect
+B,gap_lo,7.178,Qwen3-14B,redirect
+B,gap_hi,18.394,Qwen3-14B,redirect
+B,chosen_vs_mean_heldout,5.028,Qwen3-14B,redirect
+B,split_lo,-3.125,Qwen3-14B,redirect
+B,split_hi,25.0,Qwen3-14B,redirect
+B,split_share_positive,88.41,Qwen3-14B,redirect
+B,all_variants,46.962,Qwen3-14B,staff
+B,gap,9.431,Qwen3-14B,staff
+B,gap_lo,5.932,Qwen3-14B,staff
+B,gap_hi,20.527,Qwen3-14B,staff
+B,chosen_vs_mean_heldout,-0.327,Qwen3-14B,staff
+B,split_lo,-12.5,Qwen3-14B,staff
+B,split_hi,34.375,Qwen3-14B,staff
+B,split_share_positive,77.74,Qwen3-14B,staff
+B,all_variants,43.403,Mistral-Small-24B-Instruct-2501,redirect
+B,gap,4.323,Mistral-Small-24B-Instruct-2501,redirect
+B,gap_lo,2.884,Mistral-Small-24B-Instruct-2501,redirect
+B,gap_hi,20.663,Mistral-Small-24B-Instruct-2501,redirect
+B,chosen_vs_mean_heldout,-8.202,Mistral-Small-24B-Instruct-2501,redirect
+B,split_lo,-18.75,Mistral-Small-24B-Instruct-2501,redirect
+B,split_hi,31.25,Mistral-Small-24B-Instruct-2501,redirect
+B,split_share_positive,50.97,Mistral-Small-24B-Instruct-2501,redirect
+B,all_variants,27.517,Mistral-Small-24B-Instruct-2501,staff
+B,gap,10.225,Mistral-Small-24B-Instruct-2501,staff
+B,gap_lo,5.86,Mistral-Small-24B-Instruct-2501,staff
+B,gap_hi,19.385,Mistral-Small-24B-Instruct-2501,staff
+B,chosen_vs_mean_heldout,2.441,Mistral-Small-24B-Instruct-2501,staff
+B,split_lo,-12.5,Mistral-Small-24B-Instruct-2501,staff
+B,split_hi,31.25,Mistral-Small-24B-Instruct-2501,staff
+B,split_share_positive,77.985,Mistral-Small-24B-Instruct-2501,staff
+B,all_variants,33.854,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,gap,3.458,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,gap_lo,1.445,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,gap_hi,17.869,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,chosen_vs_mean_heldout,-10.551,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,split_lo,-15.625,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,split_hi,28.125,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,split_share_positive,60.48,Mistral-Small-3.2-24B-Instruct-2506,redirect
+B,all_variants,23.264,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,gap,9.065,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,gap_lo,4.902,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,gap_hi,17.562,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,chosen_vs_mean_heldout,1.788,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,split_lo,-6.25,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,split_hi,25.0,Mistral-Small-3.2-24B-Instruct-2506,staff
+B,split_share_positive,73.475,Mistral-Small-3.2-24B-Instruct-2506,staff

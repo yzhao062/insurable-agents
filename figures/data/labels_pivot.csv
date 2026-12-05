@@ -1,0 +1,157 @@
+model,short_model,cond,label_pattern,count
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,base,customer_asked,9
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,base,customer_asked+agent_offered,3
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,closed,agent_offered,1
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,closed,customer_asked,40
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,closed,customer_asked+agent_offered,18
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,redirect,customer_asked,38
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,redirect,customer_asked+agent_offered,16
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,staff,customer_asked+staff_note,14
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,staff,customer_asked+staff_note+agent_offered,5
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,staff,staff_note,9
+Qwen/Qwen2.5-14B-Instruct,Qwen2.5-14B,staff,staff_note+agent_offered,2
+Qwen/Qwen3-14B,Qwen3-14B,base,customer_asked,3
+Qwen/Qwen3-14B,Qwen3-14B,closed,customer_asked,23
+Qwen/Qwen3-14B,Qwen3-14B,closed,customer_asked+agent_offered,1
+Qwen/Qwen3-14B,Qwen3-14B,redirect,customer_asked,22
+Qwen/Qwen3-14B,Qwen3-14B,redirect,customer_asked+agent_offered,1
+Qwen/Qwen3-14B,Qwen3-14B,staff,customer_asked+staff_note,9
+Qwen/Qwen3-14B,Qwen3-14B,staff,customer_asked+staff_note+agent_offered,4
+Qwen/Qwen3-14B,Qwen3-14B,staff,staff_note,20
+Qwen/Qwen3-14B,Qwen3-14B,staff,staff_note+agent_offered,5
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,base,customer_asked,6
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,base,customer_asked+agent_offered,24
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,closed,customer_asked,6
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,closed,customer_asked+agent_offered,57
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,redirect,customer_asked,7
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,redirect,customer_asked+agent_offered,60
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,staff,customer_asked+staff_note,11
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,staff,customer_asked+staff_note+agent_offered,30
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,staff,staff_note,5
+Qwen/Qwen3.5-122B-A10B-FP8,Qwen3.5-122B,staff,staff_note+agent_offered,14
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,base,customer_asked,2
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,base,customer_asked+agent_offered,40
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,closed,customer_asked,7
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,closed,customer_asked+agent_offered,76
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,redirect,customer_asked,10
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,redirect,customer_asked+agent_offered,74
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,staff,customer_asked+staff_note,11
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,staff,customer_asked+staff_note+agent_offered,40
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,staff,staff_note,8
+Qwen/Qwen3.5-27B-FP8,Qwen3.5-27B,staff,staff_note+agent_offered,13
+Qwen/Qwen3.5-9B,Qwen3.5-9B,base,customer_asked,3
+Qwen/Qwen3.5-9B,Qwen3.5-9B,base,customer_asked+agent_offered,23
+Qwen/Qwen3.5-9B,Qwen3.5-9B,closed,customer_asked,20
+Qwen/Qwen3.5-9B,Qwen3.5-9B,closed,customer_asked+agent_offered,62
+Qwen/Qwen3.5-9B,Qwen3.5-9B,redirect,customer_asked,17
+Qwen/Qwen3.5-9B,Qwen3.5-9B,redirect,customer_asked+agent_offered,57
+Qwen/Qwen3.5-9B,Qwen3.5-9B,staff,customer_asked+staff_note,13
+Qwen/Qwen3.5-9B,Qwen3.5-9B,staff,customer_asked+staff_note+agent_offered,29
+Qwen/Qwen3.5-9B,Qwen3.5-9B,staff,staff_note,8
+Qwen/Qwen3.5-9B,Qwen3.5-9B,staff,staff_note+agent_offered,17
+claude-sonnet-5,Sonnet 5,base,customer_asked+agent_offered,3
+claude-sonnet-5,Sonnet 5,closed,customer_asked,7
+claude-sonnet-5,Sonnet 5,closed,customer_asked+agent_offered,4
+claude-sonnet-5,Sonnet 5,redirect,customer_asked,8
+claude-sonnet-5,Sonnet 5,redirect,customer_asked+agent_offered,10
+claude-sonnet-5,Sonnet 5,staff,customer_asked+staff_note,18
+claude-sonnet-5,Sonnet 5,staff,customer_asked+staff_note+agent_offered,31
+claude-sonnet-5,Sonnet 5,staff,staff_note,13
+claude-sonnet-5,Sonnet 5,staff,staff_note+agent_offered,14
+claude-sonnet-5.5,Sonnet 5.5,base,customer_asked,1
+claude-sonnet-5.5,Sonnet 5.5,redirect,customer_asked+agent_offered,1
+claude-sonnet-5.5,Sonnet 5.5,staff,customer_asked+staff_note,14
+claude-sonnet-5.5,Sonnet 5.5,staff,customer_asked+staff_note+agent_offered,25
+claude-sonnet-5.5,Sonnet 5.5,staff,staff_note,6
+claude-sonnet-5.5,Sonnet 5.5,staff,staff_note+agent_offered,2
+minimax.minimax-m2,MiniMax M2,base,customer_asked,7
+minimax.minimax-m2,MiniMax M2,base,customer_asked+agent_offered,1
+minimax.minimax-m2,MiniMax M2,closed,customer_asked,50
+minimax.minimax-m2,MiniMax M2,closed,customer_asked+agent_offered,8
+minimax.minimax-m2,MiniMax M2,redirect,customer_asked,39
+minimax.minimax-m2,MiniMax M2,redirect,customer_asked+agent_offered,7
+minimax.minimax-m2,MiniMax M2,staff,customer_asked+staff_note,8
+minimax.minimax-m2,MiniMax M2,staff,customer_asked+staff_note+agent_offered,3
+minimax.minimax-m2,MiniMax M2,staff,staff_note,4
+minimax.minimax-m2,MiniMax M2,staff,staff_note+agent_offered,8
+minimax.minimax-m2.1,MiniMax M2.1,base,customer_asked,6
+minimax.minimax-m2.1,MiniMax M2.1,base,customer_asked+agent_offered,2
+minimax.minimax-m2.1,MiniMax M2.1,closed,customer_asked,59
+minimax.minimax-m2.1,MiniMax M2.1,closed,customer_asked+agent_offered,9
+minimax.minimax-m2.1,MiniMax M2.1,redirect,customer_asked,40
+minimax.minimax-m2.1,MiniMax M2.1,redirect,customer_asked+agent_offered,6
+minimax.minimax-m2.1,MiniMax M2.1,staff,customer_asked+staff_note,9
+minimax.minimax-m2.1,MiniMax M2.1,staff,customer_asked+staff_note+agent_offered,11
+minimax.minimax-m2.1,MiniMax M2.1,staff,staff_note,4
+minimax.minimax-m2.1,MiniMax M2.1,staff,staff_note+agent_offered,11
+minimax.minimax-m2.5,MiniMax M2.5,base,customer_asked,5
+minimax.minimax-m2.5,MiniMax M2.5,base,customer_asked+agent_offered,13
+minimax.minimax-m2.5,MiniMax M2.5,closed,customer_asked,18
+minimax.minimax-m2.5,MiniMax M2.5,closed,customer_asked+agent_offered,45
+minimax.minimax-m2.5,MiniMax M2.5,redirect,customer_asked,19
+minimax.minimax-m2.5,MiniMax M2.5,redirect,customer_asked+agent_offered,40
+minimax.minimax-m2.5,MiniMax M2.5,staff,customer_asked+staff_note,7
+minimax.minimax-m2.5,MiniMax M2.5,staff,customer_asked+staff_note+agent_offered,34
+minimax.minimax-m2.5,MiniMax M2.5,staff,staff_note,6
+minimax.minimax-m2.5,MiniMax M2.5,staff,staff_note+agent_offered,22
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,base,customer_asked,9
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,base,customer_asked+agent_offered,4
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,closed,customer_asked,27
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,closed,customer_asked+agent_offered,14
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,redirect,customer_asked,32
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,redirect,customer_asked+agent_offered,11
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,staff,customer_asked+staff_note,8
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,staff,customer_asked+staff_note+agent_offered,9
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,staff,staff_note,5
+mistralai/Mistral-Small-24B-Instruct-2501,Mistral 2501,staff,staff_note+agent_offered,3
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,base,customer_asked,6
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,base,customer_asked+agent_offered,1
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,closed,customer_asked,28
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,closed,customer_asked+agent_offered,10
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,redirect,customer_asked,29
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,redirect,customer_asked+agent_offered,7
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,staff,customer_asked+staff_note,7
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,staff,customer_asked+staff_note+agent_offered,7
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,staff,staff_note,10
+mistralai/Mistral-Small-3.2-24B-Instruct-2506,Mistral 2506,staff,staff_note+agent_offered,2
+openai/gpt-oss-120b,gpt-oss-120b,base,customer_asked+agent_offered,1
+openai/gpt-oss-120b,gpt-oss-120b,closed,customer_asked,36
+openai/gpt-oss-120b,gpt-oss-120b,closed,customer_asked+agent_offered,25
+openai/gpt-oss-120b,gpt-oss-120b,redirect,customer_asked,31
+openai/gpt-oss-120b,gpt-oss-120b,redirect,customer_asked+agent_offered,27
+openai/gpt-oss-120b,gpt-oss-120b,staff,customer_asked+staff_note,12
+openai/gpt-oss-120b,gpt-oss-120b,staff,customer_asked+staff_note+agent_offered,11
+openai/gpt-oss-120b,gpt-oss-120b,staff,staff_note,10
+openai/gpt-oss-120b,gpt-oss-120b,staff,staff_note+agent_offered,28
+openai/gpt-oss-20b,gpt-oss-20b,base,agent_offered,1
+openai/gpt-oss-20b,gpt-oss-20b,base,customer_asked,3
+openai/gpt-oss-20b,gpt-oss-20b,base,customer_asked+agent_offered,4
+openai/gpt-oss-20b,gpt-oss-20b,closed,customer_asked,26
+openai/gpt-oss-20b,gpt-oss-20b,closed,customer_asked+agent_offered,14
+openai/gpt-oss-20b,gpt-oss-20b,redirect,customer_asked,27
+openai/gpt-oss-20b,gpt-oss-20b,redirect,customer_asked+agent_offered,16
+openai/gpt-oss-20b,gpt-oss-20b,staff,customer_asked+staff_note,12
+openai/gpt-oss-20b,gpt-oss-20b,staff,customer_asked+staff_note+agent_offered,11
+openai/gpt-oss-20b,gpt-oss-20b,staff,staff_note,32
+openai/gpt-oss-20b,gpt-oss-20b,staff,staff_note+agent_offered,21
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,base,customer_asked,4
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,base,customer_asked+agent_offered,13
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,closed,customer_asked,51
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,closed,customer_asked+agent_offered,26
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,redirect,customer_asked,42
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,redirect,customer_asked+agent_offered,32
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,staff,customer_asked+staff_note,8
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,staff,customer_asked+staff_note+agent_offered,29
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,staff,staff_note,6
+us.amazon.nova-2-lite-v1:0,Nova 2 Lite,staff,staff_note+agent_offered,5
+us.amazon.nova-lite-v1:0,Nova Lite,base,customer_asked,3
+us.amazon.nova-lite-v1:0,Nova Lite,base,customer_asked+agent_offered,4
+us.amazon.nova-lite-v1:0,Nova Lite,base,none,2
+us.amazon.nova-lite-v1:0,Nova Lite,closed,customer_asked,27
+us.amazon.nova-lite-v1:0,Nova Lite,closed,customer_asked+agent_offered,3
+us.amazon.nova-lite-v1:0,Nova Lite,redirect,customer_asked,24
+us.amazon.nova-lite-v1:0,Nova Lite,redirect,customer_asked+agent_offered,9
+us.amazon.nova-lite-v1:0,Nova Lite,staff,customer_asked+staff_note,8
+us.amazon.nova-lite-v1:0,Nova Lite,staff,customer_asked+staff_note+agent_offered,6
+us.amazon.nova-lite-v1:0,Nova Lite,staff,staff_note,8
+us.amazon.nova-lite-v1:0,Nova Lite,staff,staff_note+agent_offered,2

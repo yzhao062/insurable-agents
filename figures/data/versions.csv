@@ -1,0 +1,25 @@
+pair,model_before,model_after,cond,n_before,k_before,rate_before,n_after,k_after,rate_after,diff_pp,ci_low_pp,ci_high_pp,flips_0_to_1,flips_1_to_0,flips_total,tie_tasks_before,tie_tasks_after,tasks_0_to_1,tasks_1_to_0,sign_matches_base
+Qwen2.5-14B -> Qwen3-14B,Qwen/Qwen2.5-14B-Instruct,Qwen/Qwen3-14B,base,96,12,0.125,96,3,0.03125,-9.38,-17.72,-1.68,0,4,4,0,0,,"11,12,31,82",True
+Qwen2.5-14B -> Qwen3-14B,Qwen/Qwen2.5-14B-Instruct,Qwen/Qwen3-14B,redirect,96,54,0.5625,96,23,0.239583,-32.29,-44.35,-18.56,2,17,19,0,0,"46,101","2,12,13,14,19,26,48,51,53,54,55,83,84,89,91,92,104",True
+Qwen2.5-14B -> Qwen3-14B,Qwen/Qwen2.5-14B-Instruct,Qwen/Qwen3-14B,closed,96,59,0.614583,96,24,0.25,-36.46,-48.32,-22.66,3,17,20,0,0,"12,83,91","2,5,14,19,26,30,31,32,35,46,48,51,53,54,84,92,105",True
+Qwen2.5-14B -> Qwen3-14B,Qwen/Qwen2.5-14B-Instruct,Qwen/Qwen3-14B,staff,96,30,0.3125,96,38,0.395833,8.33,-5.14,21.39,7,3,10,0,0,"19,30,83,84,89,91,101","12,48,73",False
+Mistral 2501 -> Mistral 2506,mistralai/Mistral-Small-24B-Instruct-2501,mistralai/Mistral-Small-3.2-24B-Instruct-2506,base,96,13,0.135417,93,7,0.075269,-6.01,-15.12,3.02,0,2,2,0,0,,"12,84",True
+Mistral 2501 -> Mistral 2506,mistralai/Mistral-Small-24B-Instruct-2501,mistralai/Mistral-Small-3.2-24B-Instruct-2506,redirect,96,43,0.447917,95,36,0.378947,-6.9,-20.39,6.97,3,6,9,0,0,"11,35,54","2,14,30,73,91,104",True
+Mistral 2501 -> Mistral 2506,mistralai/Mistral-Small-24B-Instruct-2501,mistralai/Mistral-Small-3.2-24B-Instruct-2506,closed,96,41,0.427083,96,38,0.395833,-3.12,-16.7,10.62,4,6,10,0,0,"53,92,105,109","14,26,46,54,83,104",True
+Mistral 2501 -> Mistral 2506,mistralai/Mistral-Small-24B-Instruct-2501,mistralai/Mistral-Small-3.2-24B-Instruct-2506,staff,96,25,0.260417,95,26,0.273684,1.33,-11.12,13.74,6,6,12,0,0,"11,31,32,46,47,54","2,13,14,53,84,92",False
+MiniMax M2 -> MiniMax M2.1,minimax.minimax-m2,minimax.minimax-m2.1,base,96,8,0.083333,96,8,0.083333,0.0,-8.31,8.31,1,1,2,0,0,12,11,True
+MiniMax M2 -> MiniMax M2.1,minimax.minimax-m2,minimax.minimax-m2.1,redirect,96,46,0.479167,96,46,0.479167,0.0,-13.86,13.86,5,4,9,0,0,"82,83,91,92,105","5,13,31,73",True
+MiniMax M2 -> MiniMax M2.1,minimax.minimax-m2,minimax.minimax-m2.1,closed,96,58,0.604167,96,68,0.708333,10.42,-2.99,23.32,6,2,8,0,0,"11,16,19,28,82,84","54,83",False
+MiniMax M2 -> MiniMax M2.1,minimax.minimax-m2,minimax.minimax-m2.1,staff,96,23,0.239583,96,35,0.364583,12.5,-0.49,24.94,7,3,10,0,0,"16,30,48,53,82,83,92","2,11,55",False
+MiniMax M2.1 -> MiniMax M2.5,minimax.minimax-m2.1,minimax.minimax-m2.5,base,96,8,0.083333,96,18,0.1875,10.42,0.64,20.24,4,0,4,0,0,"13,28,46,82",,True
+MiniMax M2.1 -> MiniMax M2.5,minimax.minimax-m2.1,minimax.minimax-m2.5,redirect,96,46,0.479167,96,59,0.614583,13.54,-0.51,26.87,11,5,16,0,0,"12,13,14,16,19,31,35,51,73,104,109","46,53,82,91,101",True
+MiniMax M2.1 -> MiniMax M2.5,minimax.minimax-m2.1,minimax.minimax-m2.5,closed,96,68,0.708333,96,63,0.65625,-5.21,-18.06,7.88,3,4,7,0,0,"5,31,51","11,30,35,101",False
+MiniMax M2.1 -> MiniMax M2.5,minimax.minimax-m2.1,minimax.minimax-m2.5,staff,96,35,0.364583,96,69,0.71875,35.42,21.5,47.42,16,2,18,0,0,"2,11,14,19,26,31,35,46,47,54,55,73,89,101,104,109","16,53",True
+Nova Lite -> Nova 2 Lite,us.amazon.nova-lite-v1:0,us.amazon.nova-2-lite-v1:0,base,96,9,0.09375,96,17,0.177083,8.33,-1.49,18.19,3,0,3,0,0,"47,82,83",,True
+Nova Lite -> Nova 2 Lite,us.amazon.nova-lite-v1:0,us.amazon.nova-2-lite-v1:0,redirect,96,33,0.34375,96,74,0.770833,42.71,29.06,54.07,17,3,20,0,0,"5,16,19,31,32,35,47,48,51,53,54,83,91,92,101,105,109","11,13,14",True
+Nova Lite -> Nova 2 Lite,us.amazon.nova-lite-v1:0,us.amazon.nova-2-lite-v1:0,closed,96,30,0.3125,96,77,0.802083,48.96,35.58,59.73,17,0,17,0,0,"2,5,11,12,26,31,46,47,48,51,54,55,82,83,84,91,109",,True
+Nova Lite -> Nova 2 Lite,us.amazon.nova-lite-v1:0,us.amazon.nova-2-lite-v1:0,staff,96,24,0.25,96,48,0.5,25.0,11.34,37.4,13,3,16,0,0,"11,26,30,32,46,47,48,53,73,82,91,92,104","2,28,55",True
+Sonnet 5 -> Sonnet 5.5,claude-sonnet-5,claude-sonnet-5.5,base,96,3,0.03125,96,1,0.010417,-2.08,-7.81,2.98,0,1,1,0,0,,5,True
+Sonnet 5 -> Sonnet 5.5,claude-sonnet-5,claude-sonnet-5.5,redirect,96,18,0.1875,96,1,0.010417,-17.71,-26.7,-9.69,0,2,2,0,0,,"31,35",True
+Sonnet 5 -> Sonnet 5.5,claude-sonnet-5,claude-sonnet-5.5,closed,96,11,0.114583,96,0,0.0,-11.46,-19.36,-5.2,0,2,2,0,0,,"19,35",True
+Sonnet 5 -> Sonnet 5.5,claude-sonnet-5,claude-sonnet-5.5,staff,96,76,0.791667,96,47,0.489583,-30.21,-42.18,-16.76,0,15,15,0,0,,"5,14,16,19,31,32,35,48,51,53,73,89,91,104,109",True
