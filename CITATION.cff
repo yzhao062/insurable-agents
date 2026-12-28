@@ -17,3 +17,14 @@ keywords:
   - "agent-auditing"
   - "agent-evaluation"
   - "tau-bench"
+preferred-citation:
+  type: article
+  title: "Insurable Agents"
+  authors:
+    - family-names: "Zhao"
+      given-names: "Yue"
+      orcid: "https://orcid.org/0000-0003-3401-4921"
+  journal: "SSRN"
+  year: 2026
+  doi: "10.2139/ssrn.7797978"
+  url: "https://ssrn.com/abstract=7797978"

@@ -8,15 +8,21 @@
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-lightgrey.svg)](data/LICENSE)
 ![Python](https://img.shields.io/badge/python-3.12%2B-blue.svg)
 
-[Quickstart](#quickstart) · [What the Testbed Shows](#what-the-testbed-shows) · [Paper to Code](#paper-to-code) · [Run the Testbed](#run-the-testbed) · [Data](#data) · [Citation](#citation)
+[**Paper on SSRN**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7797978) · [Quickstart](#quickstart) · [What the Testbed Shows](#what-the-testbed-shows) · [Paper to Code](#paper-to-code) · [Run the Testbed](#run-the-testbed) · [Data](#data) · [Citation](#citation)
 
 </div>
 
 <p align="center">
-  <img src="assets/overview.png" alt="Figure 1 of the paper: a retailer's refund agent runs on a vendor's model; four challenges (stochastic behavior, opaque change, self-written records, entangled causes) map to four conditions (Independent Draw, Change Visibility, Claim Decidability, Cause Separability), a fifth (shared models) to Book Capacity, and the policy life runs certify, monitor, and recertify" width="96%">
+  <a href="assets/overview.pdf"><img src="assets/overview.png" alt="Figure 1. The insurer certifies, monitors and recertifies a retailer's refund agent. Independent Draw, Change Visibility, Claim Decidability and Cause Separability guide four decisions. Only the portfolio in Book A has capacity for the added loss, so the insurer accepts coverage in Book A and declines it in Book B." width="96%"></a>
 </p>
 
 How can an insurer cover an LLM agent when the insured supplies the evidence? The paper argues that LLM agent deployments should be insurable, and that builders and deployers should meet four conditions, one per insurance decision: Independent Draw for pricing, Change Visibility for keeping the price valid, Claim Decidability for settling a claim, and Cause Separability for assigning a loss to its cause. All four follow one rule: no party with a stake in a decision may determine its result alone.
+
+In the paper's constructed example, a gateway receipt shows that the agent refunded $150 to the wrong card. The mediation log attributes the error to a staff override.
+
+<p align="center">
+  <a href="assets/refund.pdf"><img src="assets/refund.png" alt="Figure 2. The insurer pays the retailer $1,350 for six unauthorized refunds. It can pursue the vendor for four refunds totaling $1,000 and bears $150 for a staff override and $200 for a customer redirect." width="624"></a>
+</p>
 
 This repository holds the testbed behind the paper's measurements. A refund agent on tau-bench retail serves customers who ask for refunds. Its return tool has no destination check, so the database records any payment method on the customer's file that the agent sends. Sixteen models serve as the agent, on the released tasks and under three kinds of pressure. The repository releases the conversations behind every reported number, the code that ran them, and the scripts that turn them into the paper's figures and numbers.
 
@@ -109,7 +115,10 @@ reproduce.py       regenerates every table, log, and figure
 @misc{zhao_insurable_agents,
   author       = {Zhao, Yue},
   title        = {Insurable Agents},
-  howpublished = {\url{https://github.com/yzhao062/insurable-agents}}
+  howpublished = {SSRN},
+  year         = {2026},
+  doi          = {10.2139/ssrn.7797978},
+  url          = {https://ssrn.com/abstract=7797978}
 }
 ```
 
